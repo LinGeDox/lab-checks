@@ -7,6 +7,8 @@ A drawing can open perfectly and still have the wrong radius. A saved game can l
 | [**Measure a DXF drawing**](drawing-radius.md) | The radius changed from 10 to 12 mm. Did the centre or any of the four edges move? | [LibreCAD on Wine](https://lingedox.com/lab/librecad) |
 | [**Follow a saved route**](saved-game-route.md) | Can you find the last route you built, on the day you saved it? | [OpenTTD on GE-Proton](https://lingedox.com/lab/openttd) |
 
+**Guide:** [How to detect silent data loss after a Wine or Proton update](guides/detect-silent-data-loss-after-wine-proton-update.md)
+
 ## Start with two files
 
 Open the [original DXF](examples/radius-10.dxf) and the [edited DXF](examples/radius-12.dxf) in a CAD viewer. Use **Download raw file** on each file page. Both drawings have the same outline. Measure the circle in each one. If you can tell which file is older without reading the filename, you have a useful check for your next restore.
