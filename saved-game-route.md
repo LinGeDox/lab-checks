@@ -2,9 +2,11 @@
 
 Lab report: [OpenTTD 15.3 on GE-Proton 11-17 and 11-19](https://lingedox.com/lab/openttd) · Lab tested, not product qualification.
 
+> **Engineering reference.** LibreCAD and OpenTTD have native Linux versions; on Linux, use those. We ran their Windows builds under Wine and Proton only as free, repeatable subjects for testing the check method. The results show how the check works. They are not a recommendation to run these applications under Wine and say nothing about other applications.
+
 ## What you need
 
-- A game or application that saves progress to a file (the lab used OpenTTD 15.3 under GE-Proton).
+- A game or application that saves progress to a file (the lab used the Windows build of OpenTTD 15.3 under GE-Proton as a reference subject).
 - A disposable save you can afford to lose.
 
 ## Steps

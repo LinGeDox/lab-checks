@@ -25,6 +25,8 @@ Step-by-step versions with example files: [drawing check](../drawing-radius.md) 
 
 ## What we measured
 
+> **Engineering reference.** LibreCAD and OpenTTD have native Linux versions; on Linux, use those. We ran their Windows builds under Wine and Proton only as free, repeatable subjects for testing the check method. The results show how the check works. They are not a recommendation to run these applications under Wine and say nothing about other applications.
+
 ### A CAD drawing under Wine
 
 [LibreCAD 2.2.1.6, Windows build, Wine 11.0](https://lingedox.com/lab/librecad?utm_source=ld-github&utm_medium=ld-referral&utm_campaign=ld-silent-loss). We changed one radius from 10 mm to 12 mm, then moved the drawing from WineHQ 11.0 to a Wine 11.0 Vanilla build and back.

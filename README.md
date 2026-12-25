@@ -2,10 +2,12 @@
 
 A drawing can open perfectly and still have the wrong radius. A saved game can load with an entire train route missing. These two manual checks help you catch an older file after a Windows app update, a Wine or Proton change, or a restore on Linux.
 
+> **Engineering reference.** LibreCAD and OpenTTD have native Linux versions; on Linux, use those. We ran their Windows builds under Wine and Proton only as free, repeatable subjects for testing the check method. The results show how the check works. They are not a recommendation to run these applications under Wine and say nothing about other applications.
+
 | Pick a check | What to look for | Our lab notes |
 | --- | --- | --- |
-| [**Measure a DXF drawing**](drawing-radius.md) | The radius changed from 10 to 12 mm. Did the centre or any of the four edges move? | [LibreCAD on Wine](https://lingedox.com/lab/librecad) |
-| [**Follow a saved route**](saved-game-route.md) | Can you find the last route you built, on the day you saved it? | [OpenTTD on GE-Proton](https://lingedox.com/lab/openttd) |
+| [**Measure a DXF drawing**](drawing-radius.md) | The radius changed from 10 to 12 mm. Did the centre or any of the four edges move? | [LibreCAD (engineering reference)](https://lingedox.com/lab/librecad) |
+| [**Follow a saved route**](saved-game-route.md) | Can you find the last route you built, on the day you saved it? | [OpenTTD (engineering reference)](https://lingedox.com/lab/openttd) |
 
 **Guide:** [How to detect silent data loss after a Wine or Proton update](guides/detect-silent-data-loss-after-wine-proton-update.md)
 

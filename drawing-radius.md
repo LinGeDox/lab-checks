@@ -24,6 +24,8 @@ Choose **Download raw file** on each file page. These are new, synthetic DXF exa
 
 ## What we observed
 
+> **Engineering reference.** LibreCAD and OpenTTD have native Linux versions; on Linux, use those. We ran their Windows builds under Wine and Proton only as free, repeatable subjects for testing the check method. The results show how the check works. They are not a recommendation to run these applications under Wine and say nothing about other applications.
+
 In the [LibreCAD 2.2.1.6 lab report](https://lingedox.com/lab/librecad), the Windows build ran under Wine 11.0. Four of seven cycles completed. The others stopped because of incomplete observation or an exit failure. A separate control caught a deliberate 0.002 mm shift, a missing edge and a wrong layer. That shift was a test input, not a manufacturing tolerance.
 
 [Report your measurement](https://github.com/LinGeDox/lab-checks/issues/new?template=check-result.md) · [Back to both checks](README.md)
