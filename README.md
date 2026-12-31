@@ -9,7 +9,10 @@ A drawing can open perfectly and still have the wrong radius. A saved game can l
 | [**Measure a DXF drawing**](drawing-radius.md) | The radius changed from 10 to 12 mm. Did the centre or any of the four edges move? | [LibreCAD (engineering reference)](https://lingedox.com/lab/librecad) |
 | [**Follow a saved route**](saved-game-route.md) | Can you find the last route you built, on the day you saved it? | [OpenTTD (engineering reference)](https://lingedox.com/lab/openttd) |
 
-**Guide:** [How to detect silent data loss after a Wine or Proton update](guides/detect-silent-data-loss-after-wine-proton-update.md)
+**Guides**
+
+- [How to detect silent data loss after a Wine or Proton update](guides/detect-silent-data-loss-after-wine-proton-update.md)
+- [How to go back to an earlier GE-Proton build without losing track of your save](guides/go-back-to-an-earlier-ge-proton-build.md)
 
 ## Start with two files
 
